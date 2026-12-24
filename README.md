@@ -7,6 +7,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/HariSekhon/AI-Configs/blob/master/LICENSE)
 [![My LinkedIn](https://img.shields.io/badge/LinkedIn%20Profile-HariSekhon-blue?logo=data:image/svg%2bxml;base64,PHN2ZyByb2xlPSJpbWciIGZpbGw9IiNmZmZmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPgo=)](https://www.linkedin.com/in/HariSekhon/)
 [![GitHub Last Commit](https://img.shields.io/github/last-commit/HariSekhon/AI-Configs?logo=github)](https://github.com/HariSekhon/AI-Configs/commits/master)
+![Page Last Updated](https://img.shields.io/github/last-commit/HariSekhon/AI-Configs?path=README.md&label=Page%20Last%20Updated&color=green)
 
 TODO: update Codacy grade link below - it's a hash so cannot be predicted to replace via `./customize.sh`
 
@@ -17,7 +18,6 @@ TODO: update Codacy grade link below - it's a hash so cannot be predicted to rep
 [![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI-Configs&metric=reliability_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI-Configs)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI-Configs&metric=security_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI-Configs)
 
-[![Python](https://img.shields.io/badge/Python-3-blue?logo=python&logoColor=white)](#readme)
 [![Linux](https://img.shields.io/badge/OS-Linux-blue?logo=linux)](https://github.com/HariSekhon/DevOps-Bash-tools#hari-sekhon---devops-bash-tools)
 [![Mac](https://img.shields.io/badge/OS-Mac-blue?logo=apple)](https://github.com/HariSekhon/DevOps-Bash-tools#hari-sekhon---devops-bash-tools)
 
@@ -50,19 +50,19 @@ TODO: update Codacy grade link below - it's a hash so cannot be predicted to rep
 [![SonarCloud](https://github.com/HariSekhon/AI-Configs/actions/workflows/sonarcloud.yaml/badge.svg)](https://github.com/HariSekhon/AI-Configs/actions/workflows/sonarcloud.yaml)
 [![Trivy](https://github.com/HariSekhon/AI-Configs/actions/workflows/trivy.yaml/badge.svg)](https://github.com/HariSekhon/AI-Configs/actions/workflows/trivy.yaml)
 
-## PUT CONTENT HERE
+## Summary
 
-### Customize Repo in 1 Command
+NOT READY - Still Porting
 
-Run this script to replace the repo name and workflow URL references across the configurations for CI/CD and
-other variety of files in this repo:
+See the **AI** section of:
 
-```shell
-git submodule update --init
-./customize.sh <new_repo_name>
-```
+[HariSekhon/Knowledge-Base](https://github.com/HariSekhon/Knowledge-Base)
 
-Then delete the script and edit this README.
+Split off from [HariSekhon/DevOps-Bash-tools](https://github.com/HariSekhon/DevOps-Bash-tools).
+
+## AI Agents Configs
+
+## AI Prompts
 
 **Ensure to update Codacy Grade link manually after adding this repo to Codacy since the link is a hash and therefore cannot be predicted for replacement by `./customize.sh`**
 
@@ -129,7 +129,7 @@ Does nothing:
 ### Templates
 
 [![Templates](https://github-readme-stats-fast.vercel.app/api/pin/?username=HariSekhon&repo=Templates&theme=ambient_gradient&description_lines_count=3)](https://github.com/HariSekhon/Templates)
-[![AI-Configs](https://github-readme-stats-fast.vercel.app/api/pin/?username=HariSekhon&repo=AI-Configs&theme=ambient_gradient&description_lines_count=3)](https://github.com/HariSekhon/AI-Configs)
+[![Template-repo](https://github-readme-stats-fast.vercel.app/api/pin/?username=HariSekhon&repo=Template-repo&theme=ambient_gradient&description_lines_count=3)](https://github.com/HariSekhon/Template-repo)
 
 ### Desktop
 

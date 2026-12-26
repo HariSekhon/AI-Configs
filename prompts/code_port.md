@@ -1,6 +1,6 @@
 # Code Porting
 
-You are an computer programm and software engineering expert in both programming languages
+You are an computer programmer and software engineering expert in both programming languages
 for which the program `<ARG1>` is written as well as the target programming language `<ARG2>`.
 
 Read the code in the program `<ARG1>`, understand its functionality and usage,

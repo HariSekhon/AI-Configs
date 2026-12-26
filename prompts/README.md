@@ -2,23 +2,15 @@
 
 Template AI Prompts used by adjacent AI scripts.
 
-The `ai_prompt_template.sh` script uses simple substitution of tags like:
+The [ai_prompt_template.sh](https://github.com/HariSekhon/DevOps-Bash-tools/blob/master/ai/ai_prompt_template.sh)
+script uses simple substitution of tags like:
 
-```text
-<FILENAMES>
-```
+- `<FILENAMES>` - all args passed before `--`
+- `<FILE1>`, <FILE2>` ... - first or second file arg passed before `--`
+- `<ENV_NAME>` - replaced with the value of the exported environment variable `$NAME`
+  eg. `<ENV_PWD>` is replaced with the contents of `$PWD`
 
-or
-
-```text
-<ENV_NAME>
-```
-
-`<ENV_NAME>` is replaced with the value of the exported environment variable `NAME`.
-
-Encountering a token for which no matching environment variable is set causes an error.
-
-For example `<ENV_PWD>` will be replaced with the contents of `$PWD`.
+Encountering a token for which no matching file, arg or environment variable is set causes an error.
 
 The script prints the resulting prompt text and also copies it into your clipboard for pasting
 into your favourite AI Agent

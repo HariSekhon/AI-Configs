@@ -1,4 +1,4 @@
-# Travel Tips Prompt
+# Travel Tips Review
 
 Please audit this travel tips document below using the full validation instructions:
 

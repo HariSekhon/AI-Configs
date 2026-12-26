@@ -6,9 +6,9 @@ The [ai_prompt_template.sh](https://github.com/HariSekhon/DevOps-Bash-tools/blob
 script uses simple substitution of tags like:
 
 - `<FILENAMES>` - all args passed before `--`
-- `<FILE1>`, `<FILE2>` ... - first or second file arg passed before `--` - these can be partial file basename substring
+- `<FILE1>`, `<FILE2>` .. `<FILEn>` - first, second or Nth file arg passed before `--` - these can be partial file basename substring
   matches and find the code or markdown template from a list of directories
-- `<ARG1>`, `<ARG2>` ... - first or second explicit arg passed after `--`
+- `<ARG1>`, `<ARG2>` .. `<ARGn>` - first, second or Nth explicit arg passed after `--`
 - `<ENV_NAME>` - replaced with the value of the exported environment variable `$NAME`
   eg. `<ENV_PWD>` is replaced with the contents of `$PWD`
 

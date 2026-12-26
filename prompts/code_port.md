@@ -20,4 +20,5 @@ Create extensive tests and mocks, try to get to 100% code coverage or as close a
 If the existing program has tests, port all of its test cases as part of the new test suite.
 
 Write a `README.md` or update the an existing `README.md` for the program including its design and usage
-and anything else you think is relevant, use your best judgement as an expert in software engineering documentation.
+and anything else you think is relevant, use your best judgement as an expert in software engineering documentation
+tuned for this project's main GitHub `README.md`.

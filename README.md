@@ -54,7 +54,7 @@ TODO: update Codacy grade link below - it's a hash so cannot be predicted to rep
 
 NOT READY - Still Porting
 
-See the **AI** section of:
+See the [**AI**](https://github.com/HariSekhon/Knowledge-Base/blob/main/ai.md) section of:
 
 [HariSekhon/Knowledge-Base](https://github.com/HariSekhon/Knowledge-Base)
 

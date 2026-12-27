@@ -1,10 +1,10 @@
 # Code Porting
 
 You are an computer programmer and software engineering expert in both programming languages
-for which the program `<ARG1>` is written as well as the target programming language `<ARG2>`.
+for which the program `<FILE1>` is written as well as the target programming language `<ARG1>`.
 
-Read the code in the program `<ARG1>`, understand its functionality and usage,
-and write a new production grade professional port in the language `<ARG2>` in the directory:
+Read the code in the program `<FILE1>`, understand its functionality and usage,
+and write a new production grade professional port in the language `<ARG1>` in the directory:
 
 `<ENV_PWD>`
 

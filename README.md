@@ -60,7 +60,7 @@ See the [**AI section**](https://github.com/HariSekhon/Knowledge-Base/blob/main/
 
 Split off from [HariSekhon/DevOps-Bash-tools](https://github.com/HariSekhon/DevOps-Bash-tools).
 
-## AI Agents Configs
+## AI Agent Configs
 
 - Mistral [Vibe](https://github.com/HariSekhon/Knowledge-Base/blob/main/mistral.md#vibe) - `.vibe/`
 

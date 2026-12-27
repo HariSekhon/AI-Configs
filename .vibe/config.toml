@@ -18,72 +18,11 @@
 #             M i s t r a l   V i b e   D e s k t o p   C o n f i g
 # ============================================================================ #
 
-# XXX: Changing model or any "Always allow" approvals in the Vibe Desktop rewrites
-#      this file and strips out all comments as it re-serializes and requires Git revert
+# This config takes precedence over adjacent config.d/*.toml which get merged underneath at runtime
 
-# default_approval_policy = "smart-approve"
+# Keep this file empty and ~/.vibe/config.toml symlinked to catch Mistral
+# daring to make any untracked config changes,
+# then backport to config.d/*.toml and Git revert any changes to this file
 
-#active_model = "ollama-gemma4:e4b-mlx"
-
-[[providers]]
-name = "ollama"
-api_base = "http://127.0.0.1:11434/v1"
-api_key_env_var = ""
-
-[[models]]
-name = "gemma4:e4b-mlx"
-provider = "ollama"
-alias = "ollama-gemma4:e4b-mlx"
-
-[tools.read_file]
-permission = "ask"
-allowlist_extra = [
-    "vibe-path:directory_recursive:/Users/hari/github",
-    # directory_recursive on /private/tmp may expose too much
-    "vibe-path:exact:/private/tmp/vibe_diff_review.txt",
-]
-
-[tools.write_file]
-permission = "ask"
-allowlist_extra = [
-    "vibe-path:directory_recursive:/Users/hari/github",
-    # directory_recursive on /private/tmp may expose too much
-    "vibe-path:exact:/private/tmp/vibe_diff_review.txt",
-]
-denylist = [
-  "**/.git",
-  "**/.git/**",
-]
-
-[tools.edit]
-permission = "ask"
-allowlist_extra = [
-    "vibe-path:directory_recursive:/Users/hari/github",
-    # directory_recursive on /private/tmp may expose too much
-    "vibe-path:exact:/private/tmp/vibe_diff_review.txt",
-]
-denylist = [
-    "**/.git",
-    "**/.git/**",
-]
-
-[tools.bash]
-# if you're lazy
-#default_approval_policy = "auto-approve"
-permission = "ask"
-allowlist_extra = [
-    "vibe-path:directory_recursive:/Users/hari/github",
-    "vibe-path:directory_recursive:/bin",
-    #"vibe-path:directory_recursive:/sbin",
-    "vibe-path:directory_recursive:/usr/bin",
-    #"vibe-path:directory_recursive:/usr/sbin",
-    "vibe-path:directory_recursive:/usr/local/bin",
-    #"vibe-path:directory_recursive:/usr/local/sbin",
-    "vibe-path:directory_recursivei:/opt/homebrew/bin",
-    #"vibe-path:directory_recursive:/opt/homebrew/sbin",
-    "vibe-path:directory_recursive:/Users/hari/google-cloud-sdk/bin",
-]
-
-# prompts for web searches without this
-[tools.connector_web_search_open_url]
-permission = "always"
+# Changing model or clicking "Always allow" approvals in Vibe Desktop rewrites
+# this file and strips out all comments as it re-serializes and requires Git revert

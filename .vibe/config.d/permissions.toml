@@ -30,6 +30,7 @@ allowlist_extra = [
     "vibe-path:directory_recursive:/Users/hari/github",
     # directory_recursive on /private/tmp may expose too much
     "vibe-path:exact:/private/tmp/vibe_diff_review.txt",
+    "vibe-path:exact:/private/tmp/vibe_push_review.diff",
 ]
 
 [tools.write_file]

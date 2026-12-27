@@ -2,7 +2,9 @@
 
 Read the files listed below from disk, analyze their dependencies, and provide a professional code review.
 
+```text
 <FILENAMES>
+```
 
 You are approved to read relevant files in the git repo containing these files.
 Do not ask for permission to read relevant adjacent files in the git repo.

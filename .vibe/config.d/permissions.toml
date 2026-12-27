@@ -69,7 +69,7 @@ allowlist_extra = [
     #"vibe-path:directory_recursive:/usr/sbin",
     "vibe-path:directory_recursive:/usr/local/bin",
     #"vibe-path:directory_recursive:/usr/local/sbin",
-    "vibe-path:directory_recursivei:/opt/homebrew/bin",
+    "vibe-path:directory_recursive:/opt/homebrew/bin",
     #"vibe-path:directory_recursive:/opt/homebrew/sbin",
     "vibe-path:directory_recursive:/Users/hari/google-cloud-sdk/bin",
 ]

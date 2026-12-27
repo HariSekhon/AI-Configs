@@ -18,9 +18,12 @@
 #             M i s t r a l   V i b e   D e s k t o p   C o n f i g
 # ============================================================================ #
 
+# XXX: Changing model or any "Always allow" approvals in the Vibe Desktop rewrites
+#      this file and strips out all comments as it re-serializes and requires Git revert
+
 # default_approval_policy = "smart-approve"
 
-active_model = "ollama-gemma4:e4b-mlx"
+#active_model = "ollama-gemma4:e4b-mlx"
 
 [[providers]]
 name = "ollama"
@@ -60,8 +63,8 @@ allowlist_extra = [
     "vibe-path:exact:/private/tmp/vibe_diff_review.txt",
 ]
 denylist = [
-  "**/.git",
-  "**/.git/**",
+    "**/.git",
+    "**/.git/**",
 ]
 
 [tools.bash]
@@ -70,13 +73,13 @@ denylist = [
 permission = "ask"
 allowlist_extra = [
     "vibe-path:directory_recursive:/Users/hari/github",
-    "vibe-path:directory_recursive/bin",
+    "vibe-path:directory_recursive:/bin",
     #"vibe-path:directory_recursive:/sbin",
     "vibe-path:directory_recursive:/usr/bin",
     #"vibe-path:directory_recursive:/usr/sbin",
     "vibe-path:directory_recursive:/usr/local/bin",
     #"vibe-path:directory_recursive:/usr/local/sbin",
-    "vibe-path:directory_recursive/opt/homebrew/bin",
+    "vibe-path:directory_recursivei:/opt/homebrew/bin",
     #"vibe-path:directory_recursive:/opt/homebrew/sbin",
     "vibe-path:directory_recursive:/Users/hari/google-cloud-sdk/bin",
 ]

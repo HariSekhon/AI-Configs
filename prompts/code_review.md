@@ -1,6 +1,6 @@
 # Code Review
 
-Please read the files listed below from disk, analyze their dependencies, and provide a professional code review.
+Read the files listed below from disk, analyze their dependencies, and provide a professional code review.
 
 <FILENAMES>
 

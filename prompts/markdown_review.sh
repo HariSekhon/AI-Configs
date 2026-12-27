@@ -2,7 +2,7 @@
 
 Read the files listed below directly from disk, find all issues and propose fixes:
 
-```
+```text
 <FILENAMES>
 ```
 

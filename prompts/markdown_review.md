@@ -21,7 +21,8 @@ Focus on:
 - Fact Checking
 - Technical accuracy - cross reference against the latest online technical documentation
 - Incorrect or Outdated Knowledge
-- Markdown, Typos and Formatting Errors
+- Markdown syntax, structure and best practices
+- Typos and Formatting Errors
 - Security Issues and Information Leaks
 - Readability and Maintainability
 - Broken Links - follow and check all links and anchors - both internal to the repo and on the internet.

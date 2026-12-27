@@ -51,6 +51,8 @@ denylist = [
 ]
 
 [tools.bash]
+# if you're lazy
+#default_approval_policy = "auto-approve"
 permission = "ask"
 allowlist_extra = [
     "vibe-path:directory_recursive:/Users/hari/github",

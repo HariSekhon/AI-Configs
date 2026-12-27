@@ -19,7 +19,7 @@
 # ============================================================================ #
 
 # Merges into ~/.vibe/config.toml at runtime
-# but ~/.vibe/config.toml take precedence so you must revision control and manage that too
+# but ~/.vibe/config.toml takes precedence so you must revision control and manage that too
 # in order to ensure that not superceding config is written by Vibe Desktop or CLI
 
 #active_model = "ollama-gemma4:e4b-mlx"

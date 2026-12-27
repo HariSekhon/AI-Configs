@@ -62,6 +62,8 @@ Split off from [HariSekhon/DevOps-Bash-tools](https://github.com/HariSekhon/DevO
 
 ## AI Agents Configs
 
+- Mistral [Vibe](https://github.com/HariSekhon/Knowledge-Base/blob/main/mistral.md#vibe) - `.vibe/`
+
 ## AI Prompts
 
 **Ensure to update Codacy Grade link manually after adding this repo to Codacy since the link is a hash and therefore cannot be predicted for replacement by `./customize.sh`**

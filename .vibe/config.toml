@@ -18,6 +18,8 @@
 #             M i s t r a l   V i b e   D e s k t o p   C o n f i g
 # ============================================================================ #
 
+# default_approval_policy = "smart-approve"
+
 [tools.read_file]
 permission = "ask"
 allowlist_extra = [

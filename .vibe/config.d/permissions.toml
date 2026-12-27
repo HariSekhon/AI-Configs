@@ -21,7 +21,7 @@
 # Merges into ~/.vibe/config.toml at runtime
 # but ~/.vibe/config.toml take precedence so you must revision control and manage that too
 
-# default_approval_policy = "smart-approve"
+default_approval_policy = "smart-approve"
 
 [tools.read_file]
 permission = "ask"

@@ -23,7 +23,7 @@
 # Trusted folders load that folder's project-local .vibe/ for config, hooks, skills, and agents
 #
 # XXX: Security: trusted folders' .vibe/hooks.toml can run shell commands on your local system
-#                so this must only allow trusted directories your have authored yourself
+#                so this must only allow trusted directories you have authored yourself
 
 # So it's good to be able to catch in a git diff if this has been modified
 

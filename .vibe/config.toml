@@ -1,0 +1,61 @@
+#
+#  Author: Hari Sekhon
+#  Date: 2026-12-27 16:29:21 +0800 (Sun, 27 Dec 2026)
+#
+#  vim:ts=4:sts=4:sw=4:et
+#
+#  https://github.com/HariSekhon
+#
+#  License: see accompanying Hari Sekhon LICENSE file
+#
+#  If you're using my code you're welcome to connect with me on LinkedIn
+#  and optionally send me feedback
+#
+#  https://www.linkedin.com/in/HariSekhon
+#
+
+# ============================================================================ #
+#             M i s t r a l   V i b e   D e s k t o p   C o n f i g
+# ============================================================================ #
+
+[tools.read_file]
+permission = "ask"
+allowlist_extra = [
+    "vibe-path:directory_recursive:/Users/hari/github",
+    # directory_recursive on /private/tmp may expose too much
+    "vibe-path:exact:/private/tmp/vibe_diff_review.txt",
+]
+
+[tools.write_file]
+permission = "ask"
+allowlist_extra = [
+    "vibe-path:directory_recursive:/Users/hari/github",
+    # directory_recursive on /private/tmp may expose too much
+    "vibe-path:exact:/private/tmp/vibe_diff_review.txt",
+]
+denylist = [
+  "**/.git",
+  "**/.git/**",
+]
+
+[tools.edit]
+permission = "ask"
+allowlist_extra = [
+    "vibe-path:directory_recursive:/Users/hari/github",
+    # directory_recursive on /private/tmp may expose too much
+    "vibe-path:exact:/private/tmp/vibe_diff_review.txt",
+]
+denylist = [
+  "**/.git",
+  "**/.git/**",
+]
+
+[tools.bash]
+permission = "ask"
+allowlist_extra = [
+    "vibe-path:directory_recursive:/Users/hari/github",
+]
+
+# prompts for web searches without this
+[tools.connector_web_search_open_url]
+permission = "always"

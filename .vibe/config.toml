@@ -20,6 +20,18 @@
 
 # default_approval_policy = "smart-approve"
 
+active_model = "ollama-gemma4:e4b-mlx"
+
+[[providers]]
+name = "ollama"
+api_base = "http://127.0.0.1:11434/v1"
+api_key_env_var = ""
+
+[[models]]
+name = "gemma4:e4b-mlx"
+provider = "ollama"
+alias = "ollama-gemma4:e4b-mlx"
+
 [tools.read_file]
 permission = "ask"
 allowlist_extra = [

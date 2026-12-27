@@ -26,6 +26,7 @@
 [tools.read_file]
 permission = "ask"
 allowlist_extra = [
+    "vibe-path:directory_recursive:/Users/hari/.vibe",
     "vibe-path:directory_recursive:/Users/hari/github",
     # directory_recursive on /private/tmp may expose too much
     "vibe-path:exact:/private/tmp/vibe_diff_review.txt",

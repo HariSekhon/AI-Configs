@@ -16,10 +16,10 @@ The safety of my execution environment is the highest priority.
 
 Focus on:
 
-Potential bugs or edge-case failures.
-Security vulnerabilities (e.g., injection, unsafe variable expansion).
-Adherence to its language best practices.
-Readability and maintainability.
+- Potential bugs or edge-case failures
+- Security vulnerabilities (e.g., injection, unsafe variable expansion)
+- Adherence to its language best practices
+- Readability and maintainability
 
 Do not bother telling me what you checked, positives or what checks succeeded.
 Minimize output, list only the issues to fix or improve.

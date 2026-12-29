@@ -16,7 +16,7 @@ Find the following issues:
 
 Review the changes that will be pushed from the following Git checkout directory before I push it to the upstream git remote:
 
-<ENV_PWD>
+{{ENV_PWD}}
 
 Run the following command in the directory above to capture the outgoing diff.
 Review each change and its surrounding context against the instructions above.

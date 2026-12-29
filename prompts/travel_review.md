@@ -105,15 +105,19 @@ Preserve existing conventions unless there's a good reason to change them.
 
 #### Footnotes and Source References
 
-For factual claims that benefit from evidence, suggest inline superscript
-HTML links:
+For factual claims that benefit from evidence, suggest markdown footnotes:
 
-`<sup><a href="https://example.com/source">1</a></sup>`
+```markdown
+Claim here.[^1]
+
+[^1]: https://example.com/source — Source name, date
+```
 
 Rules:
 
-- Place immediately after the sentence's full stop
-- Sequential numbering resets per sentence (no cross-document renumbering)
+- Place `[^n]` immediately after the sentence's full stop
+- Use sequential numbering across the entire document (1, 2, 3, ...)
+- Define each footnote at the end of the document or in a references section
 - Link to the most relevant supporting source; prefer official/authoritative
 - Don't cite trivial statements
 - Prioritise citations for: visa requirements, legal restrictions, transport
@@ -121,10 +125,6 @@ Rules:
 - Don't cite unsupported or unverified info
 - Ensure the source actually supports the sentence
 - Avoid duplicate references where one source covers adjacent claims
-- Suggest a references section at the end if multiple citations are
-  introduced
-
-Use `<sup><a href="...">1</a></sup>` format, not markdown footnote syntax.
 
 ### 7. Check for Contradictions and Duplication
 
@@ -224,8 +224,7 @@ Conflicting or repetitive information.
 
 #### 8. Citation Recommendations
 
-Sentences benefiting from superscript source links, with suggested
-`<sup><a href="...">1</a></sup>` references.
+Sentences benefiting from markdown footnote references (`[^1]`).
 
 #### 9. Copy-Ready Markdown Changes
 

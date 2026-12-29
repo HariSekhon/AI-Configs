@@ -6,6 +6,8 @@ Read the files listed below one per line directly from disk and review them, the
 {{FILENAMES}}
 ```
 
+Also read the adjacent `README.md` for how they are interpreted.
+
 You are approved to read relevant files in the git repo containing these files.
 Do not ask for permission to read relevant adjacent files in the git repo.
 

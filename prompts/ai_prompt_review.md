@@ -12,7 +12,7 @@ Do not ask for permission to read relevant adjacent files in the git repo.
 Do not edit anything and only execute safe read-only commands.
 
 Return only actionable findings, each numbered for concise reference.
-Cite the exact source line or inclusive line range as `Lines 14–15`.
+Cite the exact source line or inclusive line range as `Lines 14-15`.
 
 Keep it as concise as possible.
 

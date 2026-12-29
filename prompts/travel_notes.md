@@ -5,14 +5,16 @@ Read my latest Travel Notes from my macOS Notes app and with the help of my
 incorporate my latest notes into the ~/github/knowlege travel pages by editing them in the style and
 layout of my existing travel notes.
 
-Where relevant provide sources as superscript in the following format, where you reset the anchor numerical
-counter per sentence so that I don't have to renumber them in future:
+Where relevant provide sources as markdown footnote references in the following format, with sequential
+numbering across the entire document (1, 2, 3, ...):
 
-```html
-<sup><a href="https://...">1</a></sup>
+```markdown
+Claim here.[^1]
+
+[^1]: <https://example.com/source> — Source name, date
 ```
 
-I do not want an index of links at the bottom of the page.
+Define each footnote at the end of the document in a references section.
 
 Ensure no line is longer than 120 characters except for where the entire line is a single link that would break
 if split across lines.

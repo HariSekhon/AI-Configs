@@ -3,7 +3,7 @@
 Read the files listed below directly from disk, find all issues and propose fixes:
 
 ```text
-<FILENAMES>
+{{FILENAMES}}
 ```
 
 You are approved to read relevant files in the git repo containing these files.

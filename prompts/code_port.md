@@ -1,9 +1,14 @@
 # Code Porting
 
-You are a computer programmer and software engineering expert in both programming languages
-for which the program `{{FILE1}}` is written as well as the target programming language `{{ARG1}}`.
+You are a software engineering expert.
 
-Read the code in the program `{{FILE1}}`, understand its functionality and usage,
+Read the code in the program:
+
+```text
+{{FILE1}}
+```
+
+Understand its functionality and usage,
 and write a new production grade professional port in the language `{{ARG1}}` in the directory:
 
 `{{ENV_PWD}}`

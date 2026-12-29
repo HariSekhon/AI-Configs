@@ -27,5 +27,5 @@ Focus on:
 Use current, authoritative online guidance to identify actionable improvements;
 apply only guidance relevant to the prompts and cite sources when it informs a finding.
 
-Do not bother telling me what you checked, positives or what checks succeeded.
+Do not bother telling me what you checked, positives, or what checks succeeded.
 Minimize output, list only the issues to fix or improve.

@@ -110,7 +110,7 @@ For factual claims that benefit from evidence, suggest markdown footnotes:
 ```markdown
 Claim here.[^1]
 
-[^1]: https://example.com/source — Source name, date
+[^1]: <https://example.com/source> — Source name, date
 ```
 
 Rules:

@@ -9,7 +9,7 @@ Read the files listed below directly from disk and review them, they contain AI 
 You are approved to read relevant files in the git repo containing these files.
 Do not ask for permission to read relevant adjacent files in the git repo.
 
-Do not execute any code or edit anything.
+Do not edit anything and only execute safe read-only commands.
 
 Return only actionable findings, each numbered for concise reference.
 Cite the exact source line or inclusive line range as `Lines 14–15`.

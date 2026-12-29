@@ -3,7 +3,7 @@
 Read the files listed below one per line directly from disk and review them, they contain AI Prompts:
 
 ```text
-<FILENAMES>
+{{FILENAMES}}
 ```
 
 You are approved to read relevant files in the git repo containing these files.

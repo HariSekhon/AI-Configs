@@ -227,31 +227,16 @@ Conflicting or repetitive information.
 Sentences benefiting from superscript source links, with suggested
 `<sup><a href="...">1</a></sup>` references.
 
-#### 9. Verified Information
-
-Confirm important existing tips that remain accurate.
-
-#### 10. Copy-Ready Markdown Changes
+#### 9. Copy-Ready Markdown Changes
 
 All recommended changes as copy-ready markdown snippets.
 
-For every finding include where applicable:
+For each finding: **Priority** (Critical/High/Medium/Low), **Location**,
+**Issue**, **Evidence** (with source URL + date), **Recommendation**.
 
-- **Priority:** Critical / High / Medium / Low
-- **Location:** Relevant heading or section
-- **Issue:** What is wrong or missing
-- **Evidence:** Explanation and supporting source URL(s)
-- **Source date:** Publication or last-updated date, if available
-- **Recommendation:** Exactly what to change or add
+#### Summary
 
-#### Final Summary
-
-- Total findings by priority
-- Number of broken/problematic links
-- Number of recommended new links/citations
-- Number of missing travel tips identified
-- Overall document quality assessment
-- Any limitations that prevented a complete audit
+Totals by priority, link/citation counts, quality assessment, limitations.
 
 The goal is a thoroughly fact-checked, current, practical, professionally
 maintained travel tips document — not an unnecessary rewrite. It should not

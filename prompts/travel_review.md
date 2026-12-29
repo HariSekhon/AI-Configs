@@ -1,6 +1,6 @@
 # Travel Tips Review
 
-Audit the travel tips document at
+Audit the travel tips document(s) at
 
 ```text
 {{FILENAMES}}

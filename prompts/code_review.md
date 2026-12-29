@@ -3,7 +3,7 @@
 Read the files listed below from disk, analyze their dependencies, and provide a professional code review.
 
 ```text
-<FILENAMES>
+{{FILENAMES}}
 ```
 
 You are approved to read relevant files in the git repo containing these files.

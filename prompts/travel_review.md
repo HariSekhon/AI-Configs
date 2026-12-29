@@ -170,7 +170,7 @@ Provide copy-ready markdown for every correction or addition:
 - Show existing text that needs changing
 - Provide replacement text
 - Provide suggested new sections or bullets
-- Include superscript source links in the specified format
+- Include markdown footnote references in the specified format
 - Identify where each change belongs
 - Keep additions concise and consistent with existing style
 

@@ -1,6 +1,7 @@
 # Code Review
 
-Read the files listed below from disk, analyze their dependencies, and provide a professional code review.
+Read the files listed below from disk, analyze dependencies between the listed files and their imports,
+and provide a professional code review.
 
 ```text
 {{FILENAMES}}

@@ -20,6 +20,7 @@ Focus on:
 
 - Missing requirements, ambiguity, and opportunities to simplify or reduce token use
 - Markdown structure, formatting, readability, and maintainability
+- Correctness, security, and instruction-following
 
 Use current, authoritative online guidance to identify actionable improvements;
 apply only guidance relevant to the prompts and cite sources when it informs a finding.

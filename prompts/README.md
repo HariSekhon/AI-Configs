@@ -7,8 +7,8 @@ script in the [HariSekhon/DevOps-Bash-tools](https://github.com/HariSekhon/DevOp
 Uses simple substitution of tags like:
 
 - files:
-  - `<FILENAMES>` - all args passed before `--` - these are input newline separated for readability with quotes
-    around them to reduce ambiguity
+  - `<FILENAMES>` - all args passed before `--` - these are injected quoted and newline separated for readability
+    and to reduce ambiguity
   - `<FILE1>`, `<FILE2>` .. `<FILEn>` - first, second or Nth file arg passed before `--`.
   - these can be partial file basename substring matches.
     Finds the file in `$PATH` using case insensitive search

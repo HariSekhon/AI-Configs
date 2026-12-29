@@ -23,5 +23,5 @@ Focus on:
 
 Include file paths and line numbers (or integer ranges) so I can reference or approve fixes.
 
-Do not bother telling me what you checked, positives or what checks succeeded.
+Do not bother telling me what you checked, positives, or what checks succeeded.
 Minimize output, list only the issues to fix or improve.

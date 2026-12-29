@@ -1,6 +1,6 @@
 # AI Prompt Review
 
-Read the files listed below directly from disk and review them, they contain AI Prompts:
+Read the files listed below one per line directly from disk and review them, they contain AI Prompts:
 
 ```text
 <FILENAMES>

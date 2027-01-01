@@ -20,8 +20,8 @@
 
 # See the HariSekhon/Knowledge-Base pages for how to quickly set up free local AI:
 #
-#   - Aider
-#   - Ollama
+#   - Aider  - https://github.com/HariSekhon/Knowledge-Base/blob/main/aider.md
+#   - Ollama - https://github.com/HariSekhon/Knowledge-Base/blob/main/ollama.md
 
 ---
 # Qwen was faster in my testing via ../ai/ollama_time_models.sh

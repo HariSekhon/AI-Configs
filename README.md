@@ -49,8 +49,6 @@
 
 ## Summary
 
-NOT READY - Still Porting
-
 Split off from [HariSekhon/DevOps-Bash-tools](https://github.com/HariSekhon/DevOps-Bash-tools).
 
 For documentation see the [**AI section**](https://github.com/HariSekhon/Knowledge-Base/blob/main/ai.md) of [HariSekhon/Knowledge-Base](https://github.com/HariSekhon/Knowledge-Base) which extensively covers AI Agents and AI Models, both Cloud and Local Open-Weight Models, both of which I use a lot:

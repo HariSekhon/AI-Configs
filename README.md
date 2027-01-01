@@ -1,17 +1,17 @@
 # Hari Sekhon - AI-Configs
 
-[![GitHub stars](https://img.shields.io/github/stars/HariSekhon/AI-Configs?logo=github)](https://github.com/HariSekhon/AI-Configs/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/HariSekhon/AI-Configs?logo=github)](https://github.com/HariSekhon/AI-Configs/network)
-[![LineCount](https://sloc.xyz/github/HariSekhon/AI-Configs/?badge-bg-color=2081C2)](https://github.com/boyter/scc/)
-[![Cocomo](https://sloc.xyz/github/HariSekhon/AI-Configs/?badge-bg-color=2081C2&category=cocomo)](https://github.com/boyter/scc/)
-[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/HariSekhon/AI-Configs/blob/master/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/HariSekhon/AI?logo=github)](https://github.com/HariSekhon/AI/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/HariSekhon/AI?logo=github)](https://github.com/HariSekhon/AI/network)
+[![LineCount](https://sloc.xyz/github/HariSekhon/AI/?badge-bg-color=2081C2)](https://github.com/boyter/scc/)
+[![Cocomo](https://sloc.xyz/github/HariSekhon/AI/?badge-bg-color=2081C2&category=cocomo)](https://github.com/boyter/scc/)
+[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/HariSekhon/AI/blob/master/LICENSE)
 [![My LinkedIn](https://img.shields.io/badge/LinkedIn%20Profile-HariSekhon-blue?logo=data:image/svg%2bxml;base64,PHN2ZyByb2xlPSJpbWciIGZpbGw9IiNmZmZmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPgo=)](https://www.linkedin.com/in/HariSekhon/)
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/HariSekhon/AI-Configs?logo=github)](https://github.com/HariSekhon/AI-Configs/commits/master)
-![Page Last Updated](https://img.shields.io/github/last-commit/HariSekhon/AI-Configs?path=README.md&label=Page%20Last%20Updated&color=green)
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/HariSekhon/AI?logo=github)](https://github.com/HariSekhon/AI/commits/master)
+![Page Last Updated](https://img.shields.io/github/last-commit/HariSekhon/AI?path=README.md&label=Page%20Last%20Updated&color=green)
 
 TODO: update Codacy grade link below - it's a hash so cannot be predicted to replace via `./customize.sh`
 
-[![Codacy](https://app.codacy.com/project/badge/Grade/abce2438224948fd93d462cd6aba3aaf)](https://www.codacy.com/gh/HariSekhon/AI-Configs/dashboard)
+[![Codacy](https://app.codacy.com/project/badge/Grade/abce2438224948fd93d462cd6aba3aaf)](https://www.codacy.com/gh/HariSekhon/AI/dashboard)
 [![CodeFactor](https://www.codefactor.io/repository/github/harisekhon/AI-Configs/badge)](https://www.codefactor.io/repository/github/harisekhon/AI-Configs)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI-Configs&metric=alert_status)](https://sonarcloud.io/dashboard?id=HariSekhon_AI-Configs)
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI-Configs&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI-Configs)
@@ -33,22 +33,22 @@ TODO: update Codacy grade link below - it's a hash so cannot be predicted to rep
 <!-- TODO: Replace Azure DevOps Pipeline ID here -->
 [![CI Builds Overview](https://img.shields.io/badge/CI%20Builds-Overview%20Page-blue?logo=circleci)](https://harisekhon.github.io/CI-CD/)
 [![Azure DevOps Pipeline](https://dev.azure.com/harisekhon/GitHub/_apis/build/status%2FAI-Configs?branchName=master)](https://dev.azure.com/harisekhon/GitHub/_build/latest?definitionId=15&branchName=master)
-[![GitLab Pipeline](https://img.shields.io/badge/GitLab%20CI-legacy-lightgrey?logo=gitlab)](https://gitlab.com/HariSekhon/AI-Configs/pipelines)
-[![BitBucket Pipeline](https://img.shields.io/badge/Bitbucket%20CI-legacy-lightgrey?logo=bitbucket)](https://bitbucket.org/HariSekhon/AI-Configs/addon/pipelines/home#!/)
+[![GitLab Pipeline](https://img.shields.io/badge/GitLab%20CI-legacy-lightgrey?logo=gitlab)](https://gitlab.com/HariSekhon/AI/pipelines)
+[![BitBucket Pipeline](https://img.shields.io/badge/Bitbucket%20CI-legacy-lightgrey?logo=bitbucket)](https://bitbucket.org/HariSekhon/AI/addon/pipelines/home#!/)
 
-[![Repo on GitHub](https://img.shields.io/badge/repo-GitHub-2088FF?logo=github)](https://github.com/HariSekhon/AI-Configs)
-[![Repo on GitLab](https://img.shields.io/badge/repo-GitLab-FCA121?logo=gitlab)](https://gitlab.com/HariSekhon/AI-Configs)
+[![Repo on GitHub](https://img.shields.io/badge/repo-GitHub-2088FF?logo=github)](https://github.com/HariSekhon/AI)
+[![Repo on GitLab](https://img.shields.io/badge/repo-GitLab-FCA121?logo=gitlab)](https://gitlab.com/HariSekhon/AI)
 [![Repo on Azure DevOps](https://img.shields.io/badge/repo-Azure%20DevOps-0078D7?logo=azure%20devops)](https://dev.azure.com/HariSekhon/GitHub/_git/AI-Configs)
-[![Repo on BitBucket](https://img.shields.io/badge/repo-BitBucket-0052CC?logo=bitbucket)](https://bitbucket.org/HariSekhon/AI-Configs)
+[![Repo on BitBucket](https://img.shields.io/badge/repo-BitBucket-0052CC?logo=bitbucket)](https://bitbucket.org/HariSekhon/AI)
 
-[![Markdown](https://github.com/HariSekhon/AI-Configs/actions/workflows/markdown.yaml/badge.svg)](https://github.com/HariSekhon/AI-Configs/actions/workflows/markdown.yaml)
-[![Validation](https://github.com/HariSekhon/AI-Configs/actions/workflows/validate.yaml/badge.svg)](https://github.com/HariSekhon/AI-Configs/actions/workflows/validate.yaml)
-[![Kics](https://github.com/HariSekhon/AI-Configs/actions/workflows/kics.yaml/badge.svg)](https://github.com/HariSekhon/AI-Configs/actions/workflows/kics.yaml)
-[![Grype](https://github.com/HariSekhon/AI-Configs/actions/workflows/grype.yaml/badge.svg)](https://github.com/HariSekhon/AI-Configs/actions/workflows/grype.yaml)
-[![Semgrep](https://github.com/HariSekhon/AI-Configs/actions/workflows/semgrep.yaml/badge.svg)](https://github.com/HariSekhon/AI-Configs/actions/workflows/semgrep.yaml)
-[![Semgrep Cloud](https://github.com/HariSekhon/AI-Configs/actions/workflows/semgrep-cloud.yaml/badge.svg)](https://github.com/HariSekhon/AI-Configs/actions/workflows/semgrep-cloud.yaml)
-[![SonarCloud](https://github.com/HariSekhon/AI-Configs/actions/workflows/sonarcloud.yaml/badge.svg)](https://github.com/HariSekhon/AI-Configs/actions/workflows/sonarcloud.yaml)
-[![Trivy](https://github.com/HariSekhon/AI-Configs/actions/workflows/trivy.yaml/badge.svg)](https://github.com/HariSekhon/AI-Configs/actions/workflows/trivy.yaml)
+[![Markdown](https://github.com/HariSekhon/AI/actions/workflows/markdown.yaml/badge.svg)](https://github.com/HariSekhon/AI/actions/workflows/markdown.yaml)
+[![Validation](https://github.com/HariSekhon/AI/actions/workflows/validate.yaml/badge.svg)](https://github.com/HariSekhon/AI/actions/workflows/validate.yaml)
+[![Kics](https://github.com/HariSekhon/AI/actions/workflows/kics.yaml/badge.svg)](https://github.com/HariSekhon/AI/actions/workflows/kics.yaml)
+[![Grype](https://github.com/HariSekhon/AI/actions/workflows/grype.yaml/badge.svg)](https://github.com/HariSekhon/AI/actions/workflows/grype.yaml)
+[![Semgrep](https://github.com/HariSekhon/AI/actions/workflows/semgrep.yaml/badge.svg)](https://github.com/HariSekhon/AI/actions/workflows/semgrep.yaml)
+[![Semgrep Cloud](https://github.com/HariSekhon/AI/actions/workflows/semgrep-cloud.yaml/badge.svg)](https://github.com/HariSekhon/AI/actions/workflows/semgrep-cloud.yaml)
+[![SonarCloud](https://github.com/HariSekhon/AI/actions/workflows/sonarcloud.yaml/badge.svg)](https://github.com/HariSekhon/AI/actions/workflows/sonarcloud.yaml)
+[![Trivy](https://github.com/HariSekhon/AI/actions/workflows/trivy.yaml/badge.svg)](https://github.com/HariSekhon/AI/actions/workflows/trivy.yaml)
 
 ## Summary
 

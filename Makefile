@@ -4,14 +4,14 @@
 #
 #  vim:ts=4:sts=4:sw=4:noet
 #
-#  https://github.com/HariSekhon/AI-Configs
+#  https://github.com/HariSekhon/AI
 #
 #  If you're using my code you're welcome to connect with me on LinkedIn and optionally send me feedback
 #
 #  https://www.linkedin.com/in/HariSekhon
 #
 
-REPO := HariSekhon/AI-Configs
+REPO := HariSekhon/AI
 
 CODE_FILES := $(shell git ls-files | grep -E -e '\.sh$$' -e '\.py$$' | sort)
 

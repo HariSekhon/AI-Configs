@@ -42,18 +42,6 @@ notify = ["/Users/hari/.codex/computer-use/Codex Computer Use.app/Contents/Share
 [projects."/Users/hari"]
 trust_level = "trusted"
 
-[projects."/Users/hari/github/ai"]
-trust_level = "trusted"
-
-[projects."/Users/hari/github/configs"]
-trust_level = "trusted"
-
-[projects."/Users/hari/github/bash-tools"]
-trust_level = "trusted"
-
-[projects."/Users/hari/github/knowledge"]
-trust_level = "trusted"
-
 [sandbox_workspace_write]
 writable_roots = [
   "/Users/hari/github",

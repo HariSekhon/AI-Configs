@@ -1,0 +1,33 @@
+#
+#  Author: Hari Sekhon
+#  Date: 2027-01-02 05:53:08 +1030 (Sat, 02 Jan 2027)
+#
+#  https://github.com/HariSekhon/AI
+#
+#  License: see accompanying LICENSE file
+#
+#  https://www.linkedin.com/in/HariSekhon
+#
+
+# ============================================================================ #
+#                           A I   C o n f i g   F i l e s
+# ============================================================================ #
+
+# Files to link to $HOME, one per line
+
+.aider.conf.yml
+.cline/data/settings/cli-notices.json
+.cline/data/settings/global-settings.json
+#.cline/data/settings/providers.json  # cannot commit in case it has API credentials
+.codex/config.toml
+.codex/ollama-launch.config.toml
+.copilot/settings.json
+.qwen/settings.json
+.hermes/config.yaml
+.ollama/launch/dsh
+#.ollama/launch/dsh/ollama.cordis.yml
+#.ollama/launch/dsh/settings.yaml
+.omp/agent/config.yml
+.omp/agent/models.yml
+.pi/agent/models.json
+.pi/agent/settings.json

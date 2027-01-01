@@ -62,6 +62,10 @@ Split off from [HariSekhon/DevOps-Bash-tools](https://github.com/HariSekhon/DevO
 
 ## AI Agent Configs
 
+Are found in the [HariSekhon/Configs](https://github.com/HariSekhon/Configs) submodule.
+
+- Hermes
+- Qwen4
 - Mistral [Vibe](https://github.com/HariSekhon/Knowledge-Base/blob/main/mistral.md#vibe) - `.vibe/`
 
 ## AI Prompts

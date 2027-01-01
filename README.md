@@ -16,15 +16,15 @@
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI&metric=security_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI)
 
 [![Aider](https://img.shields.io/badge/Aider-E057B5)](https://aider.chat)
-[![Cline](https://img.shields.io/badge/Cline-8A2BE2)](https://cline.bot)
+[![Cline](https://img.shields.io/badge/Cline-18181B?logo=cline&logoColor=white)](https://cline.bot)
 [![Codex](https://img.shields.io/badge/Codex-10A37F)](https://openai.com/codex/)
-[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-6F42C1)](https://github.com/features/copilot)
+[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?logo=githubcopilot&logoColor=white)](https://github.com/features/copilot)
 [![Hermes](https://img.shields.io/badge/Hermes-0000F2)](https://hermesagent.com)
-[![Ollama](https://img.shields.io/badge/Ollama-000000)](https://ollama.com)
+[![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)](https://ollama.com)
 [![OMP](https://img.shields.io/badge/OMP-37474F)](https://omp.sh)
 [![Pi](https://img.shields.io/badge/Pi-00897B)](https://pi.dev)
 [![Qwen4](https://img.shields.io/badge/Qwen4-082DFF)](https://qwen.ai)
-[![Mistral Vibe](https://img.shields.io/badge/Mistral%20Vibe-E51300)](https://mistral.ai/products/vibe)
+[![Mistral Vibe](https://img.shields.io/badge/Mistral%20Vibe-FA520F?logo=mistralai&logoColor=white)](https://mistral.ai/products/vibe)
 
 <!-- TODO: Replace Azure DevOps Pipeline ID here -->
 [![CI Builds Overview](https://img.shields.io/badge/CI%20Builds-Overview%20Page-blue?logo=circleci)](https://harisekhon.github.io/CI-CD/)
@@ -78,6 +78,14 @@ Files and directories to symlink are defined in:
 ## AI Prompts
 
 - `prompts/` directory:
+  - [`ai_prompt_review.md`](prompts/ai_prompt_review.md) - Review prompt templates for clarity, completeness, security, and maintainability without editing them
+  - [`code_port.md`](prompts/code_port.md) - Port a program to another language with production-ready code, tests, and documentation
+  - [`code_review.md`](prompts/code_review.md) - Review code for bugs, security issues, and maintainability without executing or editing it
+  - [`fix_review.md`](prompts/fix_review.md) - Propose fixes for the listed files without making any edits
+  - [`git_push_review.md`](prompts/git_push_review.md) - Review outgoing Git changes for bugs, security risks, and accidental commits before pushing
+  - [`markdown_review.md`](prompts/markdown_review.md) - Audit Markdown for accuracy, formatting, links, security, and readability
+  - [`travel_notes.md`](prompts/travel_notes.md) - Merge recent notes and travel logs into sourced travel pages while protecting uncommitted work
+  - [`travel_review.md`](prompts/travel_review.md) - Fact-check travel guides and validate their practical advice, links, sources, and Markdown
 
 ## More Core Repos
 

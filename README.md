@@ -49,8 +49,6 @@
 
 ## Summary
 
-Split off from [HariSekhon/DevOps-Bash-tools](https://github.com/HariSekhon/DevOps-Bash-tools).
-
 For documentation see the [**AI section**](https://github.com/HariSekhon/Knowledge-Base/blob/main/ai.md) of [HariSekhon/Knowledge-Base](https://github.com/HariSekhon/Knowledge-Base) which extensively covers AI Agents and AI Models, both Cloud and Local Open-Weight Models, both of which I use a lot:
 
 [![Knowledge-Base](https://github-readme-stats-fast.vercel.app/api/pin/?username=HariSekhon&repo=Knowledge-Base&theme=ambient_gradient&description_lines_count=3)](https://github.com/HariSekhon/Knowledge-Base)

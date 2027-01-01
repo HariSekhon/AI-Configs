@@ -55,10 +55,25 @@ For documentation see the [**AI section**](https://github.com/HariSekhon/Knowled
 
 ## AI Agent Configs
 
-Are found in the [HariSekhon/Configs](https://github.com/HariSekhon/Configs) submodule.
+Config files for various AI agents and models I use, which I symlink to my home directory using this command at the root of this repo:
 
-- Hermes
-- Qwen4
+```shell
+make link
+```
+
+Files and directories to symlink are defined in:
+
+[setup/files.txt](setup/files.txt)
+
+- Aider - `.aider.conf.yml`
+- Cline - `.cline/`
+- Codex - `.codex/`
+- GitHub Copilot - `.copilot/`
+- Hermes - `.hermes/`
+- Ollama - `.ollama/`
+- OMP - `.omp/`
+- Pi - `.pi/`
+- Qwen4 - `.qwen/`
 - Mistral [Vibe](https://github.com/HariSekhon/Knowledge-Base/blob/main/mistral.md#vibe) - `.vibe/`
 
 ## AI Prompts

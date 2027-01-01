@@ -31,3 +31,6 @@
 .omp/agent/models.yml
 .pi/agent/models.json
 .pi/agent/settings.json
+.vibe/config.d
+.vibe/config.toml
+.vibe/trusted_folders.toml

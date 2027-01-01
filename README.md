@@ -12,7 +12,7 @@
 TODO: update Codacy grade link below - it's a hash so cannot be predicted to replace via `./customize.sh`
 
 [![Codacy](https://app.codacy.com/project/badge/Grade/abce2438224948fd93d462cd6aba3aaf)](https://www.codacy.com/gh/HariSekhon/AI/dashboard)
-[![CodeFactor](https://www.codefactor.io/repository/github/harisekhon/AI-Configs/badge)](https://www.codefactor.io/repository/github/harisekhon/AI-Configs)
+[![CodeFactor](https://www.codefactor.io/repository/github/harisekhon/AI/badge)](https://www.codefactor.io/repository/github/harisekhon/AI)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI-Configs&metric=alert_status)](https://sonarcloud.io/dashboard?id=HariSekhon_AI-Configs)
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI-Configs&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI-Configs)
 [![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI-Configs&metric=reliability_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI-Configs)

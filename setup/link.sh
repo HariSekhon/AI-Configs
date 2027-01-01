@@ -133,10 +133,3 @@ for filename in "${conf_files[@]}"; do
         link_config "$filename"
     fi
 done
-
-link_config .gitignore_global .gitignore
-
-# drop my personal Git username and email local file in this repo into home dir
-if [[ "${USER:-}" =~ ^(hari|harisekhon|hsekhon)$ ]]; then
-    link_config .gitconfig.local
-fi

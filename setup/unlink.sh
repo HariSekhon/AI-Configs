@@ -89,9 +89,3 @@ for filename in "${conf_files[@]}"; do
         unlink_config "$filename"
     fi
 done
-
-unlink_config .gitignore_global .gitignore
-# unlink my personal .gitconfig.local which is only dropped in by link.sh under this same condition
-if [[ "${USER:-}" =~ ^(hari|harisekhon|hsekhon)$ ]]; then
-    unlink_config .gitconfig.local
-fi

@@ -78,14 +78,22 @@ Files and directories to symlink are defined in:
 ## AI Prompts
 
 - `prompts/` directory:
-  - [`ai_prompt_review.md`](prompts/ai_prompt_review.md) - Review prompt templates for clarity, completeness, security, and maintainability without editing them
-  - [`code_port.md`](prompts/code_port.md) - Port a program to another language with production-ready code, tests, and documentation
-  - [`code_review.md`](prompts/code_review.md) - Review code for bugs, security issues, and maintainability without executing or editing it
+  - [`ai_prompt_review.md`](prompts/ai_prompt_review.md) - Review prompt templates for clarity, completeness, security,
+    and maintainability without editing them
+  - [`code_port.md`](prompts/code_port.md) - Port a program to another language with production-ready code, tests, and
+    documentation
+  - [`code_review.md`](prompts/code_review.md) - Review code for bugs, security issues, and maintainability without
+    executing or editing it
   - [`fix_review.md`](prompts/fix_review.md) - Propose fixes for the listed files without making any edits
-  - [`git_push_review.md`](prompts/git_push_review.md) - Review outgoing Git changes for bugs, security risks, and accidental commits before pushing
-  - [`markdown_review.md`](prompts/markdown_review.md) - Audit Markdown for accuracy, formatting, links, security, and readability
-  - [`travel_notes.md`](prompts/travel_notes.md) - Merge recent notes and travel logs into sourced travel pages while protecting uncommitted work
-  - [`travel_review.md`](prompts/travel_review.md) - Fact-check travel guides and validate their practical advice, links, sources, and Markdown
+  - [`git_push_review.md`](prompts/git_push_review.md) - Review outgoing Git changes for bugs, security risks, and
+    accidental commits before pushing
+  - [`markdown_review.md`](prompts/markdown_review.md) - Audit Markdown for accuracy, formatting, links,
+    security, and readability
+  - [`travel_notes.md`](prompts/travel_notes.md) - Merge recent notes and travel logs into sourced travel pages while
+    protecting uncommitted work
+  - [`travel_review.md`](prompts/travel_review.md) - Fact-check travel guides and validate their
+    practical advice, links, sources, and Markdown. I use this a lot for my extensive
+    [Travel Tips](https://github.com/HariSekhon/Knowledge-Base/blob/main/travel.md) page per country
 
 ## More Core Repos
 

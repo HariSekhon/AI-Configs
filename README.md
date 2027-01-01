@@ -13,10 +13,10 @@ TODO: update Codacy grade link below - it's a hash so cannot be predicted to rep
 
 [![Codacy](https://app.codacy.com/project/badge/Grade/abce2438224948fd93d462cd6aba3aaf)](https://www.codacy.com/gh/HariSekhon/AI/dashboard)
 [![CodeFactor](https://www.codefactor.io/repository/github/harisekhon/AI/badge)](https://www.codefactor.io/repository/github/harisekhon/AI)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI-Configs&metric=alert_status)](https://sonarcloud.io/dashboard?id=HariSekhon_AI-Configs)
-[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI-Configs&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI-Configs)
-[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI-Configs&metric=reliability_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI-Configs)
-[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI-Configs&metric=security_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI-Configs)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI&metric=alert_status)](https://sonarcloud.io/dashboard?id=HariSekhon_AI)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI&metric=reliability_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI&metric=security_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI)
 
 [![Linux](https://img.shields.io/badge/OS-Linux-blue?logo=linux)](https://github.com/HariSekhon/DevOps-Bash-tools#hari-sekhon---devops-bash-tools)
 [![Mac](https://img.shields.io/badge/OS-Mac-blue?logo=apple)](https://github.com/HariSekhon/DevOps-Bash-tools#hari-sekhon---devops-bash-tools)
@@ -32,13 +32,13 @@ TODO: update Codacy grade link below - it's a hash so cannot be predicted to rep
 
 <!-- TODO: Replace Azure DevOps Pipeline ID here -->
 [![CI Builds Overview](https://img.shields.io/badge/CI%20Builds-Overview%20Page-blue?logo=circleci)](https://harisekhon.github.io/CI-CD/)
-[![Azure DevOps Pipeline](https://dev.azure.com/harisekhon/GitHub/_apis/build/status%2FAI-Configs?branchName=master)](https://dev.azure.com/harisekhon/GitHub/_build/latest?definitionId=15&branchName=master)
+[![Azure DevOps Pipeline](https://dev.azure.com/harisekhon/GitHub/_apis/build/status%2FAI?branchName=master)](https://dev.azure.com/harisekhon/GitHub/_build/latest?definitionId=15&branchName=master)
 [![GitLab Pipeline](https://img.shields.io/badge/GitLab%20CI-legacy-lightgrey?logo=gitlab)](https://gitlab.com/HariSekhon/AI/pipelines)
 [![BitBucket Pipeline](https://img.shields.io/badge/Bitbucket%20CI-legacy-lightgrey?logo=bitbucket)](https://bitbucket.org/HariSekhon/AI/addon/pipelines/home#!/)
 
 [![Repo on GitHub](https://img.shields.io/badge/repo-GitHub-2088FF?logo=github)](https://github.com/HariSekhon/AI)
 [![Repo on GitLab](https://img.shields.io/badge/repo-GitLab-FCA121?logo=gitlab)](https://gitlab.com/HariSekhon/AI)
-[![Repo on Azure DevOps](https://img.shields.io/badge/repo-Azure%20DevOps-0078D7?logo=azure%20devops)](https://dev.azure.com/HariSekhon/GitHub/_git/AI-Configs)
+[![Repo on Azure DevOps](https://img.shields.io/badge/repo-Azure%20DevOps-0078D7?logo=azure%20devops)](https://dev.azure.com/HariSekhon/GitHub/_git/AI)
 [![Repo on BitBucket](https://img.shields.io/badge/repo-BitBucket-0052CC?logo=bitbucket)](https://bitbucket.org/HariSekhon/AI)
 
 [![Markdown](https://github.com/HariSekhon/AI/actions/workflows/markdown.yaml/badge.svg)](https://github.com/HariSekhon/AI/actions/workflows/markdown.yaml)

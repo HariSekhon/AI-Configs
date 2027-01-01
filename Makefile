@@ -15,6 +15,14 @@ REPO := HariSekhon/AI
 
 CODE_FILES := $(shell git ls-files | grep -E -e '\.sh$$' -e '\.py$$' | sort)
 
+.PHONY: link
+link:
+	@setup/link.sh
+
+.PHONY: unlink
+unlink:
+	@setup/unlink.sh
+
 .PHONY: build
 build: init
 	@echo ================

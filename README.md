@@ -15,17 +15,16 @@
 [![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI&metric=reliability_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=HariSekhon_AI&metric=security_rating)](https://sonarcloud.io/dashboard?id=HariSekhon_AI)
 
-[![Linux](https://img.shields.io/badge/OS-Linux-blue?logo=linux)](https://github.com/HariSekhon/DevOps-Bash-tools#hari-sekhon---devops-bash-tools)
-[![Mac](https://img.shields.io/badge/OS-Mac-blue?logo=apple)](https://github.com/HariSekhon/DevOps-Bash-tools#hari-sekhon---devops-bash-tools)
-
-[![Mac Homebrew](https://img.shields.io/badge/Mac-Homebrew-999999?logo=apple&logoColor=white)](https://brew.sh/)
-[![Alpine](https://img.shields.io/badge/Linux-Alpine-0D597F?logo=alpine%20linux)](https://alpinelinux.org/)
-[![CentOS](https://img.shields.io/badge/Linux-CentOS-262577?logo=centos&logoColor=white)](https://www.centos.org/)
-[![Debian](https://img.shields.io/badge/Linux-Debian-A81D33?logo=debian)](https://www.debian.org/)
-[![Fedora](https://img.shields.io/badge/Linux-Fedora-294172?logo=fedora&logoColor=white)](https://getfedora.org/)
-[![Redhat](https://img.shields.io/badge/Linux-Redhat-EE0000?logo=red%20hat)](https://www.redhat.com/en)
-[![Rocky](https://img.shields.io/badge/Linux-Rocky-10B981?logo=rockylinux&logoColor=white)](https://rockylinux.org/)
-[![Ubuntu](https://img.shields.io/badge/Linux-Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com/)
+[![Aider](https://img.shields.io/badge/Aider-E057B5)](https://aider.chat)
+[![Cline](https://img.shields.io/badge/Cline-8A2BE2)](https://cline.bot)
+[![Codex](https://img.shields.io/badge/Codex-10A37F)](https://openai.com/codex/)
+[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-6F42C1)](https://github.com/features/copilot)
+[![Hermes](https://img.shields.io/badge/Hermes-0000F2)](https://hermesagent.com)
+[![Ollama](https://img.shields.io/badge/Ollama-000000)](https://ollama.com)
+[![OMP](https://img.shields.io/badge/OMP-37474F)](https://omp.sh)
+[![Pi](https://img.shields.io/badge/Pi-00897B)](https://pi.dev)
+[![Qwen4](https://img.shields.io/badge/Qwen4-082DFF)](https://qwen.ai)
+[![Mistral Vibe](https://img.shields.io/badge/Mistral%20Vibe-E51300)](https://mistral.ai/products/vibe)
 
 <!-- TODO: Replace Azure DevOps Pipeline ID here -->
 [![CI Builds Overview](https://img.shields.io/badge/CI%20Builds-Overview%20Page-blue?logo=circleci)](https://harisekhon.github.io/CI-CD/)
@@ -49,7 +48,7 @@
 
 ## Summary
 
-For documentation see the [**AI section**](https://github.com/HariSekhon/Knowledge-Base/blob/main/ai.md) of [HariSekhon/Knowledge-Base](https://github.com/HariSekhon/Knowledge-Base) which extensively covers AI Agents and AI Models, both Cloud and Local Open-Weight Models, both of which I use a lot:
+For documentation see the [**AI section**](https://github.com/HariSekhon/Knowledge-Base/blob/main/ai.md) of [HariSekhon/Knowledge-Base](https://github.com/HariSekhon/Knowledge-Base) which extensively covers AI Agents and AI Models, both Cloud and Local Open-Weight Models, all of which I use a lot:
 
 [![Knowledge-Base](https://github-readme-stats-fast.vercel.app/api/pin/?username=HariSekhon&repo=Knowledge-Base&theme=ambient_gradient&description_lines_count=3)](https://github.com/HariSekhon/Knowledge-Base)
 
@@ -65,20 +64,20 @@ Files and directories to symlink are defined in:
 
 [setup/files.txt](setup/files.txt)
 
-- Aider - `.aider.conf.yml`
-- Cline - `.cline/`
-- Codex - `.codex/`
-- GitHub Copilot - `.copilot/`
-- Hermes - `.hermes/`
-- Ollama - `.ollama/`
-- OMP - `.omp/`
-- Pi - `.pi/`
-- Qwen4 - `.qwen/`
-- Mistral [Vibe](https://github.com/HariSekhon/Knowledge-Base/blob/main/mistral.md#vibe) - `.vibe/`
+- [Aider](https://aider.chat) - `.aider.conf.yml`
+- [Cline](https://cline.bot) - `.cline/`
+- [Codex](https://openai.com/codex/) - `.codex/`
+- [GitHub Copilot](https://github.com/features/copilot) - `.copilot/`
+- [Hermes](https://hermesagent.com) - `.hermes/`
+- [Ollama](https://ollama.com) - `.ollama/`
+- [OMP](https://omp.sh) - `.omp/`
+- [Pi](https://pi.dev) - `.pi/`
+- [Qwen4](https://qwen.ai) - `.qwen/`
+- [Mistral Vibe](https://mistral.ai/products/vibe) - `.vibe/`
 
 ## AI Prompts
 
-**Ensure to update Codacy Grade link manually after adding this repo to Codacy since the link is a hash and therefore cannot be predicted for replacement by `./customize.sh`**
+- `prompts/` directory:
 
 ## More Core Repos
 

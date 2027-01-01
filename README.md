@@ -1,4 +1,4 @@
-# Hari Sekhon - AI-Configs
+# Hari Sekhon - AI
 
 [![GitHub stars](https://img.shields.io/github/stars/HariSekhon/AI?logo=github)](https://github.com/HariSekhon/AI/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/HariSekhon/AI?logo=github)](https://github.com/HariSekhon/AI/network)
